@@ -1,0 +1,18 @@
+# zavislosti a build
+node_modules
+dist
+coverage
+
+# IDE (WebStorm / VS Code)
+.idea
+.vscode
+
+# system
+.DS_Store
+Thumbs.db
+
+# lokalni soubory a logy
+*.local
+*.log
+.env
+.env.*
